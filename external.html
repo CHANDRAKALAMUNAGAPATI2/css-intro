@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CSS</title>
+    <style>
+        h2 {
+            color: rgb(184, 34, 94)
+        }
+
+        h3 {
+            color: rgb(86, 19, 118)
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1 style="color:crimson">CSS - Cascading Style Sheets</h1>
+    </center>
+    <h1>CSS</h1>
+    <p><b>CSS (Cascading Style Sheets) </b>is used to design and style web pages. It controls colors, fonts, spacing,
+        layout, and responsiveness. CSS separates content from design, making websites attractive and easy to maintain.
+        It supports multiple devices through responsive design and ensures consistent appearance across all web pages.
+    </p>
+    <ul>
+        <li>Css styles web pages</li><br>
+        <li>Cascading means priority-based styling</li><br>
+        <li>Specificity decides which rule wins.</li><br>
+        <li>CSS was created in 1994 by Håkon Wium Lie and Bert Bos.</li><br>
+        <li>W3C maintains CSS standards.</li><br>
+        <li>Current version is CSS3.</li><br>
+        <li>Responsive design adjusts layouts based on device screen size.</li>
+    </ul>
+    <h2>Why We Use CSS</h2>
+    <ul>
+        <li>To add <b>colors, fonts, spacing, and styling</b> to HTML elements.</li><br>
+        <li>To create <b>responsive designs</b> for different screen sizes.</li><br>
+        <li>To control the <b>design and layout</b> of web pages.</li><br>
+        <li>To improve <b>website appearance and user experience.</b></li><br>
+        <li>To <b>separate content from presentation</b>, keeping HTML clean.</li>
+    </ul>
+
+    <h2>3 Ways to Insert CSS into HTML</h2>
+    <h2>Inline Css</h2>
+    <p>Inline CSS is a method of applying styles directly to an HTML element using the <b>style attribute</b>. It allows
+        quick customization of individual elements, such as changing text color, font size, or background. While
+        convenient for small, one-time styling, it is not suitable for large projects because it mixes content with
+        design, making maintenance difficult and reducing reusability across multiple pages. It is best used sparingly.
+    </p>
+    <p>It uses the Style Attribute</p>
+    <p><b>Syntax:</b> <br><br>style="property : value"</p>
+
+    <h2>Internal Css</h2>
+    <p>Internal CSS involves placing CSS rules within a <b>style tag</b> inside the *section* of an HTML document. It is
+        useful for styling a single web page, allowing developers to define multiple *element* styles in one place.
+        While it keeps the page’s design centralized, it cannot be reused across other pages, increasing redundancy for
+        larger sites. Internal CSS provides moderate separation of content and design compared to inline styling.</p>
+    <p>It uses the Style Tag in the <b>Head Section</b></p>
+    <p><b>Syntax:</b><br><br>selector{ property : value }</p>
+    <h2>External Css</h2>
+    <p>External CSS is written in a <b>separate .css file</b> and linked to HTML using the <b>link tag</b>. This method
+        allows consistent styling across multiple web pages by using a single stylesheet, making websites easier to
+        maintain and update. It keeps HTML content clean and promotes separation of design and content. Although it
+        requires an additional HTTP request to load, external CSS is the most efficient method for large websites and
+        professional web development.</p>
+    <p>The CSS code is written in a another file and that file is linked to the html file by using <b>link tag</b></p>
+    <p><b>Syntax:</b><br><br>selector{ property : value }</p>
+
+    <h1>CSS Priority (Order)</h1>
+    <p>When more than one CSS rule is applied to the same element, priority decides which style is used:</p>
+    <h3>Highest Priority → Inline CSS</h3>
+    <p>Styles written directly inside the HTML tag override all other styles.</p>
+    <h3>Medium Priority → Internal CSS</h3>
+    <p>Styles written inside the style tag in the head apply unless inline CSS is present.</p>
+    <h3>Lowest Priority → External CSS</h3>
+    <p>Styles written in a separate .css file apply first and are overridden by internal or inline CSS.</p>
+    <br>
+    <h2>Final Priority Order: </h2>
+    <p><b>Inline CSS → Internal CSS → External CSS</b></p>
+
+</body>
+
+</html>
